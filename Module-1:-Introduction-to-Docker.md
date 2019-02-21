@@ -1,4 +1,4 @@
-Module 1: Introduction to Docker
+Module 1: Introduction to Docker    
 Module Slides: https://docs.google.com/presentation/d/1pucFFGDNBr0slJfQtYhObAFwoovmctRAIsy-piQYgMk/edit?usp=sharing
 
 Container 
